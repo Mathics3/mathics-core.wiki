@@ -14,8 +14,6 @@ Here is are the main (mostly) wiki pages you might want to look at first:
 * [Contributing-&-Developing](https://github.com/mathics/Mathics/wiki/Contributing-&-Developing): How you can help improve this package.
 * [[Documentation-and-tests]]: Information on how the documentation and testing system works and how to build the PDF documentation.
 * [[Documentation-markup]]: How to write tests and documentation examples.
-* [[UML-2.5-Class-Diagram-for-Mathics-Classes]]: UML class diagram.
-* [[Adding-builtin-symbols]]: How to add new builtins.
 * [[Releasing]]: The dance we go through to get this to you.
 * [[Graphics-3D]]: How Graphics 3D works.
 
