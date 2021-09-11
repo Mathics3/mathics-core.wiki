@@ -1,4 +1,4 @@
-**This page needs major rewriting***
+**This page needs major rewriting**
 
 Here is the process for adding new built-in Functions in Python to Mathics is very easy. 
 
