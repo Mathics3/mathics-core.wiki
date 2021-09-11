@@ -1,5 +1,10 @@
-Adding new built-in symbols to Mathics is very easy. Either place a new module in the `builtin` directory and add it to the list of modules in `builtin/__init__.py` or use an existing module. Create a new class derived from `Builtin`. If you want to add an operator, you should use one of the subclasses of `Operator`. Use `SympyFunction` for symbols that have a special meaning in SymPy.
+**This page needs major rewriting***
 
+Here is the process for adding new built-in Functions in Python to Mathics is very easy. 
+
+Use the structure of Mathematica to find an existing group to put it in. We will use `If` as an example. `If` is a in the Procedureal Programming group. 
+
+ Create a new class derived from `Builtin`. 
 To get an idea of how a built-in class can look like, consider the following implementation of `If`:
 
 ```py
@@ -53,3 +58,5 @@ class If(Builtin):
 The class starts with a Python _docstring_ that specifies the documentation and tests for the symbol. A list (or tuple) `attributes` can be used to assign attributes to the symbol. `Protected` is assigned by default. A dictionary `rules` can be used to add custom rules that should be applied.
 
 Python functions starting with `apply` are converted to built-in rules. Their docstring is compiled to the corresponding Mathics pattern. Pattern variables used in the pattern are passed to the Python function by their same name, plus an additional `evaluation` object. This object is needed to evaluate further expressions, print messages in the Python code, etc. Unsurprisingly, the return value of the Python function is the expression that is replaced for the matched pattern. If the function does not return any value, the Mathics expression is left unchanged. Note that you have to return `Symbol["Null"]` explicitly if you want that.
+
+If you want to add an operator, you should use one of the subclasses of `Operator`. Use `SympyFunction` for symbols that have a special meaning in SymPy.
