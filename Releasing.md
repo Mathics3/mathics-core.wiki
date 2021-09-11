@@ -5,7 +5,7 @@ _Set aside several hours, for building, CI testing, and subsidiary package build
 
 # Announce
 
-Let folks know in advance about the release. During the release of course, ensure no one is changing
+Let folks know in advance about the release. During the release, of course, ensure no one is changing
 master (except the person doing the release).
 
 # Get latest sources:
@@ -43,7 +43,7 @@ http://rst.ninjs.org/ can be used for checking the RsT.
 See also [[Documentation and tests]].
 
 
-# Check package from github
+# Check package from GitHub
 
 Todo: turn this into a script in `admin-tools`
 
