@@ -4,6 +4,8 @@ Making a Mathics3 Kernel Release
 
 *Note: This package depends on ``mathics-scanner``, so if that needs a release too, do that before this.*
 
+Check to see if we use newer releases of numpy, sympy, scipy, etc.
+
 .. code::
 
     $ PACKAGE="Mathics3"
