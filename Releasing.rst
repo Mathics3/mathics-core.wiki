@@ -103,6 +103,13 @@ Make Mathics3 Kernel packages and check
 
 Go over what is in dist and remove unnecessary files in ``dist``.
 
+Install wheel::
+
+    $ pyenv local 3.12.7 # not a latest version
+    $ pip install dist/Mathics3-${__version__}-py3-none-any.whl
+
+Look over what's installed and try a make test using that version.
+
 Release Mathics3 Kernel on Github
 =================================
 
