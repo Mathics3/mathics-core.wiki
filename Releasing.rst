@@ -6,6 +6,8 @@ Making a Mathics3 Kernel Release
 
 Check to see if we use newer releases of numpy, sympy, scipy, etc.
 
+Look over https://pypi.org/project/Mathics3/ to see that the page renders properly. Update or fix if necessary.
+
 .. code::
 
     $ PACKAGE="Mathics3"
@@ -35,6 +37,10 @@ Update Mathics3 Kernel Changes
 .. code::
 
     $ make ChangeLog
+    $ codespell ChangeLog
+    # Fix errors and rename to ChangeLog.spell-corrected
+    $ mv -v ChangeLog.orig ChangeLog
+    $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
 
 Update ``CHANGES.rst`` from ``ChangeLog``
 
@@ -51,12 +57,14 @@ This step can be deferred until Mathics3 Modules are updated
 
 .. code::
 
-   $ pyenv local 3.11 # or whatever latest Python you want to build doc with
-   $ make clean # make sure mathics-title.pdf has not been removed
+   $ pyenv local 3.12 # or whatever latest Python you want to build doc with
+   $ make clean
    $ make doc
 
 
 Look at resulting PDF and colophon
+
+Copy PDF to mathics.github.io
 
 Check Mathics3 Kernel Python versions
 ======================================
@@ -99,7 +107,7 @@ Make Mathics3 Kernel packages and check
 ::
 
     $ python -m build
-    $ twine check dist/Mathics3-$__version__*
+    $ twine check dist/[Mm]athics3-$__version__*
 
 Go over what is in dist and remove unnecessary files in ``dist``.
 
@@ -107,6 +115,9 @@ Install wheel::
 
     $ pyenv local 3.12.7 # not a latest version
     $ pip install dist/Mathics3-${__version__}-py3-none-any.whl
+    $ tar -C /tmp/gittest -xpf dist/mathics3-${__version__}.tar.gz
+    $ cd /tmp/gittext/mathcs3-{__version__} && make check
+
 
 Look over what's installed and try a make test using that version.
 
