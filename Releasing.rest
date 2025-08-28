@@ -40,9 +40,19 @@ Update Mathics3 Kernel Changes
 
     $ make ChangeLog
     $ codespell ChangeLog
+
+If ChangeLog has spelling typos, make the corrections and:
+
+.. code:: bash
+	  
     # Fix errors and rename to ChangeLog.spell-corrected
     $ mv -v ChangeLog.orig ChangeLog
     $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
+
+If the diff looks like it captures the corrections:
+
+    $ diff -u ChangeLog ChangeLog-spell-corrected > ChangeLog-spell-corrected.diff
+
 
 Update ``CHANGES.rst`` from ``ChangeLog``
 
