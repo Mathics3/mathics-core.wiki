@@ -4,6 +4,8 @@ Making a Mathics3 Kernel Release
 
 *Note: This package depends on ``mathics-scanner``, so if that needs a release too, do that before this.*
 
+If there is a newer release of mathics-scanner, update `.github/workflows` to use from PyPI rather than from github.
+
 Check to see if we use newer releases of numpy, sympy, scipy, etc.
 
 Look over https://pypi.org/project/Mathics3/ to see that the page renders properly. Update or fix if necessary.
