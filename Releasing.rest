@@ -109,7 +109,7 @@ TODO: turn this into a script in ``admin-tools``
     $ pyenv local 3.12.6 # Use a version that is not the most recent
     $ pip install -e git+https://github.com/Mathics3/${github_top_dir}.git#egg=${PACKAGE}
     $ mathics --version # see that new version appears
-    $ mathics -e "1+2"
+    $ mathics -c "1+2"
     $ pip uninstall ${PACKAGE}
     $ popd
 
