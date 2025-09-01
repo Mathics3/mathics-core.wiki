@@ -4,7 +4,7 @@ Making a Mathics3 Kernel Release
 
 *Note: This package depends on ``mathics-scanner``, so if that needs a release too, do that before this.*
 
-If there is a newer release of mathics-scanner, update `.github/workflows` to use from PyPI rather than from github.
+If there is a newer release of mathics-scanner, update ``.github/workflows`` to use from PyPI rather than from github.
 
 Check to see if we use newer releases of numpy, sympy, scipy, etc.
 
@@ -44,12 +44,11 @@ Update Mathics3 Kernel Changes
 If ChangeLog has spelling typos, make the corrections and:
 
 .. code:: bash
-	  
-    # Fix errors and rename to ChangeLog.spell-corrected
+
     $ mv -v ChangeLog.orig ChangeLog
     $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
 
-If the diff looks like it captures the corrections:
+If the diff looks like it captures the corrections::
 
     $ diff -u ChangeLog ChangeLog-spell-corrected > ChangeLog-spell-corrected.diff
 
@@ -65,7 +64,7 @@ Update ``CHANGES.rst`` from ``ChangeLog``
 Make Mathics3 PDF (optional)
 ==============================
 
-This step can be deferred until Mathics3 Modules are updated
+This step can be deferred until Mathics3 Modules are updated.
 
 .. code::
 
