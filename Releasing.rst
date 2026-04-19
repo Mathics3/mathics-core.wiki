@@ -2,9 +2,9 @@
 Making a Mathics3 Kernel Release
 ================================
 
-*Note: This package depends on ``mathics-scanner``, so if that needs a release too, do that before this.*
+*Note: This package depends on ``Mathics3-scanner``, so if that needs a release too, do that before this.*
 
-If there is a newer release of mathics-scanner, update ``.github/workflows`` to use from PyPI rather than from github.
+If there is a newer release of Mathics3-scanner, update ``.github/workflows`` to use from PyPI rather than from github.
 
 Check to see if we use newer releases of numpy, sympy, scipy, etc.
 
@@ -39,25 +39,29 @@ Update Mathics3 Kernel Changes
 .. code::
 
     $ make ChangeLog
-    $ codespell ChangeLog
+    $ head -n 6000 ChangeLog | codespell -
 
 If ChangeLog has spelling typos, make the corrections and:
 
 .. code:: bash
 
-    $ mv -v ChangeLog.orig ChangeLog
-    $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
+    $ mv -v ChangeLog ChangeLog-spell-corrected
+    $ cp -vp ChangeLog.orig ChangeLog
+    $ diff -u ChangeLog ChangeLog-spell-corrected > ChangeLog-spell-corrected.diff
 
 If the diff looks like it captures the corrections::
 
-    $ diff -u ChangeLog ChangeLog-spell-corrected > ChangeLog-spell-corrected.diff
+    $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
+    $ make ChangeLog
 
+
+And see that everything patches fine.
 
 Update ``CHANGES.rst`` from ``ChangeLog``
 
 ::
 
-    $ make check
+    $ make -j3 check
     $ git commit --amend .
     $ git push -u origin HEAD # get CI testing going early
 
@@ -68,7 +72,7 @@ This step can be deferred until Mathics3 Modules are updated.
 
 .. code::
 
-   $ pyenv local 3.12 # or whatever latest Python you want to build doc with
+   $ pyenv local 3.14 # or whatever latest Python you want to build doc with
    $ make clean
    $ make doc
 
@@ -108,6 +112,8 @@ TODO: turn this into a script in ``admin-tools``
     $ pyenv local 3.12.6 # Use a version that is not the most recent
     $ pip install -e git+https://github.com/Mathics3/${github_top_dir}.git#egg=${PACKAGE}
     $ mathics --version # see that new version appears
+    $ mathics3-codeparser-parse --version  # see that version number is correct
+    $ echo '2x + y^2' | mathics3-codeparser-parse
     $ mathics -c "1+2"
     $ pip uninstall ${PACKAGE}
     $ popd
@@ -115,22 +121,21 @@ TODO: turn this into a script in ``admin-tools``
 Make Mathics3 Kernel packages and check
 ========================================
 
+Go over mathics/Packages to make sure there is nothing that
+should not be in distribution. No private copies of packages.
+
 ::
 
-    $ python -m build
-    $ twine check dist/[Mm]athics3-$__version__*
-
-Go over what is in dist and remove unnecessary files in ``dist``.
-
-Install wheel::
-
-    $ pyenv local 3.12.7 # not a latest version
-    $ pip install dist/Mathics3-${__version__}-py3-none-any.whl
-    $ tar -C /tmp/gittest -xpf dist/mathics3-${__version__}.tar.gz
-    $ cd /tmp/gittext/mathcs3-{__version__} && make check
+    $ ./admin-tools/make-dist.sh
+    $ twine check dist/mathics3-$__version__*
 
 
-Look over what's installed and try a make test using that version.
+See what built
+
+::
+
+    $ tar -tvf ../dist/mathics3-${__version}.tar.gz
+
 
 Release Mathics3 Kernel on Github
 =================================
@@ -150,7 +155,8 @@ TODO: turn this into a script in ``admin-tools``
     $ git pull # to pull down new tag
     $ pushd /tmp/gittest
     $ pip install -e git+https://github.com/Mathics3/${github_top_dir}.git@${__version__}#egg=${PACKAGE}
-    $ python -c 'import mathics_pygments; print(mathics_pygments.__version__)'
+    $ mathics3 --version
+    $ mathics3 -c 1+1
     $ pip uninstall ${PACKAGE}
     $ popd
 
