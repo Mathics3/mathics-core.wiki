@@ -1,7 +1,7 @@
 The following packages are known to work with Mathics3 (to some extent and possibly modified).
 
 Packages in =Miscellaneous= are distributed with the Wolfram Language, and you will not find source code here.
-But you can find these distributed inside Raspberry Pi Debian packages at [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]].
+But you can find these distributed inside [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]].
 
 You can find unencumbered paclets at [[https://paclets.github.io/PacletServer/][https://paclets.github.io/PacletServer/]]
 
@@ -12,22 +12,22 @@ Feel free to update this list.
 
 | *Context Name*                           | *Version(s)* | *Where found?*                                             | *Notes*               |
 | =BoolEval=                               | 2014-05-30   | distributed with Mathics3                                  |                       |
-| =DiscreteMath`CombinatoricaV091=         | 0.91*        | [[https://github.com/Mathics3/Mathics3-Package-Combinatorica][https://github.com/Mathics3/Mathics3-Package-Combinatorica]] | Modified for Mathics3 |
-| =DiscreteMath`CombinatoricaV201=         | 2.01*        | [[https://github.com/Mathics3/Mathics3-Package-Combinatorica][https://github.com/Mathics3/Mathics3-Package-Combinatorica]] | Modified for Mathics3 |
+| =DiscreteMath`CombinatoricaV091=         | 0.91*        | [[https://github.com/Mathics3/Mathics3-Package-Combinatorica][Mathics3-Package-Combinatorica]] | Modified for Mathics3 |
+| =DiscreteMath`CombinatoricaV201=         | 2.01*        | [[https://github.com/Mathics3/Mathics3-Package-Combinatorica][Mathics3-Package-Combinatorica]] | Modified for Mathics3 |
 | =DiscreteMath`RSolve=                    | 1.5*         | distributed with Mathics3                                  | needs fixing.        |
-| =Rubi`Rubi=                              | 4.17.3.0*    | https://github.com/Mathics3/Mathics3-Package-Rubi          | partially working     | 
-| =Miscellaneous`Calendar=                 | 1.1*         | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | partially working     |
-| =Miscellaneous`ChemicalElements=         | 1.4*         | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`CityData=                 | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`Geodesy=                  | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`PhysicalConstants=        | v4*          | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`ResonanceAbsorptionLines= | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`SIUnits=                  | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`StandardAtmosphere=       | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`Units=                    | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`WorldData=                | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`WorldNames=               | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
-| =Miscellaneous`WorldPlot=                | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]] | |
+| =Rubi`Rubi=                              | 4.17.3.0*    | [[https://github.com/Mathics3/Mathics3-Package-Rubi][Mathics3-Package-Rubi]]      | partially working     | 
+| =Miscellaneous`Calendar=                 | 1.1*         | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | partially working   |
+| =Miscellaneous`ChemicalElements=         | 1.4*         | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`CityData=                 | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`Geodesy=                  | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`PhysicalConstants=        | v4*          | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`ResonanceAbsorptionLines= | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`SIUnits=                  | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`StandardAtmosphere=       | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`Units=                    | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`WorldData=                | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`WorldNames=               | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`WorldPlot=                | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
 | =Utilities`CleanSlate=                   | 1.1.3*       | distributed with Mathics3 | |
 | =VectorAnalysis`VectorAnalysis=          |              | distributed with Mathics3 | |
 
