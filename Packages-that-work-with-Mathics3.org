@@ -27,7 +27,7 @@ Feel free to update this list.
 | =Miscellaneous`Units=                    | v3.0*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
 | =Miscellaneous`WorldData=                | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
 | =Miscellaneous`WorldNames=               | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
-| =Miscellaneous`WorldPlot=                | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | |
+| =Miscellaneous`WorldPlot=                | v1.1*        | [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][Raspberry Pi Debian packages]] | not usable yet |
 | =Utilities`CleanSlate=                   | 1.1.3*       | distributed with Mathics3 | |
 | =VectorAnalysis`VectorAnalysis=          |              | distributed with Mathics3 | |
 
