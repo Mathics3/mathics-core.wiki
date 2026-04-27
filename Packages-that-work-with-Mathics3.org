@@ -1,7 +1,9 @@
 The following packages are known to work with Mathics3 (to some extent and possibly modified).
 
-Packages in =Miscellaneous= are distributed with the Wolfram Language, and you will not find source code here,
-but can find these distributed inside Raspberry Pi Debian packages at [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]].
+Packages in =Miscellaneous= are distributed with the Wolfram Language, and you will not find source code here.
+But you can find these distributed inside Raspberry Pi Debian packages at [[https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/][https://archive.raspberrypi.org/debian/pool/main/w/wolfram-engine/]].
+
+You can find unencumbered paclets at [[https://paclets.github.io/PacletServer/][https://paclets.github.io/PacletServer/]]
 
 
 
