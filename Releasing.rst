@@ -10,7 +10,7 @@ Check to see if we use newer releases of numpy, sympy, scipy, etc.
 
 Look over https://pypi.org/project/Mathics3/ to see that the page renders properly. Update or fix if necessary.
 
-.. code::
+.. code-block:: shell
 
     $ PACKAGE="Mathics3"
     $ github_top_dir="mathics-core"
@@ -28,7 +28,7 @@ github versions (of scanner) for testing. If so adjust.
 Create a new Mathics3 Kernel branch
 ===================================
 
-.. code:: bash
+.. code-block:: shell
 
     $ git checkout -b release-$__version__
     $ git commit -m"Get ready for release $__version__" .
@@ -36,14 +36,14 @@ Create a new Mathics3 Kernel branch
 Update Mathics3 Kernel Changes
 ==============================
 
-.. code::
+.. code-block:: shell
 
     $ make ChangeLog
     $ head -n 6000 ChangeLog | codespell -
 
 If ChangeLog has spelling typos, make the corrections and:
 
-.. code:: bash
+.. code-block:: shell
 
     $ mv -v ChangeLog ChangeLog-spell-corrected
     $ cp -vp ChangeLog.orig ChangeLog
@@ -70,7 +70,7 @@ Make Mathics3 PDF (optional)
 
 This step can be deferred until Mathics3 Modules are updated.
 
-.. code::
+.. code-block::
 
    $ pyenv local 3.14 # or whatever latest Python you want to build doc with
    $ make clean
@@ -84,7 +84,7 @@ Copy PDF to mathics.github.io
 Check Mathics3 Kernel Python versions
 ======================================
 
-.. code::
+.. code-block::
 
    $ ./admin-tools/check-versions.sh
 
@@ -95,7 +95,7 @@ Go to github and merge release into master.
 
 Then...
 
-.. code::
+.. code-block::
 
     $ git checkout master
     $ git pull
@@ -106,7 +106,7 @@ Check Mathics3 Kernel package from github
 
 TODO: turn this into a script in ``admin-tools``
 
-.. code::
+.. code-block::
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
     $ pyenv local 3.12.6 # Use a version that is not the most recent
@@ -124,18 +124,26 @@ Make Mathics3 Kernel packages and check
 Go over mathics/Packages to make sure there is nothing that
 should not be in distribution. No private copies of packages.
 
-::
+.. code-block:: shell
 
     $ ./admin-tools/make-dist.sh
     $ twine check dist/mathics3-$__version__*
 
 
-See what built
+See what is inside
 
-::
+.. code-block:: shell
 
     $ tar -tvf ../dist/mathics3-${__version}.tar.gz
 
+Try out the tar or the wheel in a separate Python version.
+
+::
+
+    $ cd dist
+    $ pyenv local *not_currenv_python*
+    $ pip install dist/mathics-core-${__version__}-py3-none-any.whl
+    $ cd ..
 
 Release Mathics3 Kernel on Github
 =================================
@@ -150,7 +158,7 @@ previously done).
 
 TODO: turn this into a script in ``admin-tools``
 
-.. code::
+.. code-block::
 
     $ git pull # to pull down new tag
     $ pushd /tmp/gittest
@@ -165,14 +173,14 @@ Upload the Mathics3 Kernel release to PyPI
 
 Upload it to PyPI with ``twine``:
 
-.. code::
+.. code-block::
 
     $ twine upload --verbose dist/$PACKAGE-${__version__}*{whl,gz}
 
 Move Mathics3 Kernel dist files to ``uploaded``
 ===============================================
 
-.. code::
+.. code-block::
 
     $ [[ ! -d dist/uploaded ]] || mkdir dist/uploaded
     $ mv -v dist/$PACKAGE*{whl,gz} dist/uploaded/
