@@ -1,6 +1,6 @@
 # Google Summer of Code 2027: project ideas
 
-_Draft for review. Mathics3 plans to apply to [GSoC 2027](https://summerofcode.withgoogle.com/); it has not been accepted as a mentoring organization, and how we apply is still being decided._
+_Mathics3 plans to apply to [GSoC 2027](https://summerofcode.withgoogle.com/) as a mentoring organization. Google announces the accepted organizations on February 18, 2027._
 
 Mathics3 is an open-source implementation of the Wolfram Language, written in Python on top of SymPy, mpmath and NumPy.
 
@@ -50,7 +50,7 @@ Load published packages such as Combinatorica and KnotTheory, reduce each failur
 
 ## Architecture
 
-The sizes in this section are first estimates.
+The sizes in this section are a first approximation.
 
 ### 7. Boxing and forms (350 hours)
 

@@ -1,7 +1,5 @@
 # Policy on AI tools
 
-_Draft for review by the Mathics3 maintainers._
-
 You are welcome to use AI tools when you contribute to Mathics3: to explore the code, write code, tests and documentation, review changes, or improve your English. One rule covers everything below: **you are responsible for what you submit, whichever tools you used.**
 
 ## What we expect
