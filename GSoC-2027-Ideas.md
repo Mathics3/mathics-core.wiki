@@ -13,6 +13,7 @@ These are starting points. You are welcome to propose your own idea; please disc
 * Install Mathics3 from source and run the tests: see [[Contributing-&-Developing]] and [[Documentation-and-tests]].
 * Read [[Adding-new-Built-in-Function]].
 * Introduce yourself and your idea in a [GitHub issue](https://github.com/Mathics3/mathics-core/issues) before opening a pull request.
+* Read our [[AI-Policy]]: AI tools are welcome, and you are responsible for what you submit.
 * Useful for every project: Python, Git, and some familiarity with the Wolfram Language or another computer algebra system.
 
 Contributor applications are open March 15–30, 2027 ([timeline](https://developers.google.com/open-source/gsoc/timeline)).

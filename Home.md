@@ -10,6 +10,7 @@ Here is are the main (mostly) wiki pages you might want to look at first:
 * [Contributing-&-Developing](https://github.com/mathics/Mathics/wiki/Contributing-&-Developing): How you can help improve this package.
 
 * [[GSoC-2027-Ideas]]: Project ideas for Google Summer of Code 2027 (draft).
+* [[AI-Policy]]: Using AI tools when contributing (draft).
 
 ## Implementation & Internal Documentation
 
