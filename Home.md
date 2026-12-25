@@ -9,6 +9,8 @@ Here is are the main (mostly) wiki pages you might want to look at first:
 * [latest PDF doc](http://mathics.org/docs/mathics-latest.pdf). This comes form the [Mathics.org](https://mathics.org) site.
 * [Contributing-&-Developing](https://github.com/mathics/Mathics/wiki/Contributing-&-Developing): How you can help improve this package.
 
+* [[GSoC-2027-Ideas]]: Project ideas for Google Summer of Code 2027 (draft).
+
 ## Implementation & Internal Documentation
 
 * [Contributing-&-Developing](https://github.com/mathics/Mathics/wiki/Contributing-&-Developing): How you can help improve this package.
