@@ -10,8 +10,8 @@ These are starting points. You are welcome to propose your own idea; please disc
 
 ## Before you apply
 
-* Install Mathics3 from source and run the tests: see [[Contributing-&-Developing]] and [[Documentation-and-tests]].
-* Read [[Adding-new-Built-in-Function]].
+* Install Mathics3 from source and run the tests: see [[Contributing-&-Developing]].
+* Read the [tutorial on adding a built-in function](https://mathics-development-guide.readthedocs.io/en/latest/extending/developing-code/extending/tutorial.html).
 * Introduce yourself and your idea in a [GitHub issue](https://github.com/Mathics3/mathics-core/issues) before opening a pull request.
 * Read our [[AI-Policy]]: AI tools are welcome, and you are responsible for what you submit.
 * Useful for every project: Python, Git, and some familiarity with the Wolfram Language or another computer algebra system.
